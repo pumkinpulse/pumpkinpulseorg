@@ -1,4 +1,4 @@
-import { compile } from '/js/compilerjs';
+import { compile } from '/js/compiler.js';
 
 let currentParams = {};
 
