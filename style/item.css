@@ -1,0 +1,25 @@
+.wrapper2{ display:flex;  padding:60px; background-color:rgba(1,1,1,0.6); flex-wrap: wrap; margin-left:auto; margin-right:auto; justify-content:center; background-size:200px; gap:5px;   align-items: flex-start;}
+.wrapper{ background-image:url('../images/wood.jpg'); display:flex; padding:20px;    flex-wrap: wrap; margin-left:auto; margin-right:auto; justify-content:center; background-size:200px; gap:5px;  max-width:100%;}
+.card.active {
+z-index:10;
+}
+.card.active .inner{transform: rotateY(0deg);width:200px;}
+
+.card{width:45px; height:450px;  position: relative;  transition: transform 0.8s;   filter:drop-shadow(5px 5px rgba(83, 1, 41, 0.4));  perspective: 1500px; }
+
+.inner {
+  position: relative;
+  width: 40px;
+  height: 450px;
+  transform-style: preserve-3d;
+  transition:0.8s; 
+  transform: rotateY(90deg) ;
+}
+.dvd {
+  position: absolute;
+  height: 100%;
+
+}
+.spine  { width: 45px; transform: rotateY(-90deg) translateZ(22px);   }
+.front  { width:300px; transform: rotateY(0deg) translateZ(22px); filter:brightness(100%);}
+.bottom { height:45px; width:300px; transform: rotateX(-90deg) translateZ(427px); background-color:black;  }

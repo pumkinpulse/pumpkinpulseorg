@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pumpkins Home</title>
+    <link rel="icon" type="image/x-icon" href="/images/icon.png">
+    <link rel="stylesheet" href="/style/style.css">
+    <link rel="stylesheet" href="/style/music.css">
+    <script type="module" src="/js/injectorjs"></script>
+    <script src="js/compilerjs"></script>
+
+</head>
+<body>
+  <home>
+    <row id="top">
+      <a href="show.html" class="shadow" id="homeheader"></a>
+
+      <div id="music"></div>
+    </row>
+    <row>
+      <div id="nav">navigationator</div>
+      <div class="flex_column shadow" id="main"></div>
+    </row>
+  </home>
+<style>
+home{
+  width:100vw;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  background-image:url('/images/watter.jpg');
+  background-position:fixed;
+  background-size:cover;
+  image-rendering: pixelated;
+  font-family:comic;
+  display:flex;
+  height:calc(100vh - 80px);
+  width:100vw;
+  margin:0px;
+  padding:40px;
+}
+#homeheader {
+  width:calc(97vw - 420px); 
+  background-image:url('/images/nameplate.gif'); 
+  cursor:pointer; 
+  min-height:10vh; 
+  max-height:12vh;     
+  background-repeat: no-repeat; 
+  background-size:contain;
+  background-position: center;
+}
+  #nav{
+    width:70px;
+  border: 20px solid transparent; 
+  background-image:url('/images/noh.gif');
+  background-size:23px;
+  border-image:url(/images/dickhead.png) 25 round;
+  border-image-outset: 10px;
+  border-image-width: 50px;
+  transform:rotate(-2deg);
+  margin-top:40px;
+  margin-right:40px;
+  color:--text;
+  -webkit-text-stroke:1px #b75d15;
+  }
+  #top{
+    height:20vh;
+    flex:0;
+  }
+</style>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<div class="flex nav shadow">
+      <button class="navbutton" onclick="navigate('main')">Home</button>
+    </div>
+    
+    <disp class="flex flex_column centered" id="disp"> 
+      <img class="shadow bubm orangep" src="/images/text/films.png"  onclick="navigate('itembox/films')">
+      <img class="shadow bubm redp" src="/images/text/shows.png"   onclick="navigate('itembox/shows')">
+      <img class="shadow bubm greenp" src="/images/text/books.png"   onclick="navigate('404')">
+      <img class="shadow bubm yellowp" src="/images/text/music.png"  onclick="navigate('itembox/music')">
+      <img class="shadow bubm brownp" src="/images/text/tech.png"    onclick="navigate('itembox/items')">
+      <img class="shadow bubm orangep" src="/images/text/people.png"  onclick="navigate('404')">
+    </disp>
+  
+  <style>
+/* Base styling for all images */
+.bubm {
+  /* Turns the orange image completely black by default */
+  filter: brightness(0%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4));
+  transition: filter 0.2s ease;
+  width:40vw;
+}
+
+/* Individual color shifts applied under the black mask */
+.redp    { filter: hue-rotate(330deg) brightness(0%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+.greenp  { filter: hue-rotate(120deg) brightness(0%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+.yellowp { filter: hue-rotate(20deg)  brightness(0%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+.brownp  { filter: hue-rotate(20deg)  brightness(0%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+
+/* 🌟 HOVER EFFECTS: Restores brightness to show the color */
+
+/* The original orange image reveals its native color */
+.bubm:hover {
+  filter: brightness(100%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4));
+  width:40vw;
+}
+
+/* Specific color images reveal their shifted hues on hover */
+.redp:hover    { filter: hue-rotate(320deg) brightness(100%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+.greenp:hover  { filter: hue-rotate(120deg) brightness(100%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+.yellowp:hover { filter: hue-rotate(30deg)  brightness(140%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+.brownp:hover  { filter: hue-rotate(20deg)  brightness(60%) contrast(130%) drop-shadow(5px 5px rgba(83, 1, 41, 0.4)); width:40vw;}
+
+@media (max-width: 1000px) {
+  
+}
+  </style>

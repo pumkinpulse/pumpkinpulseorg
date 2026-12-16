@@ -1,0 +1,73 @@
+ <body>
+  <div class="crt">
+<div class="crt">
+  <div class="inside">
+  <img id="home" src="/images/icons/home.svg" class="normal">
+  <img id="blog" src="/images/icons/blog.svg" class="normal">
+  <img id="media" src="/images/icons/media.svg" class="normal">
+  <img id="col" src="/images/icons/about.svg" class="normal">
+</div>
+</div>
+  </div>
+  <div>
+    <div id="home-btn">home</div>
+    <div id="blog-btn">blog</div>
+    <div id="media-btn">media</div>
+    <div id="col-btn">colllections</div>
+  </div>
+</body>
+
+<style>
+body {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.crt {
+  height: 70vh;
+  width: 70vh;
+  position: relative;
+  display: grid;
+
+}
+.inside > img {
+  grid-area: 1 / 1;
+}
+
+.crt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('/images/crt2.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  z-index: 10; 
+}
+/* Replace #home-btn:hover + #home with these rules: */
+
+body:has(#home-btn:hover) #home,
+body:has(#blog-btn:hover) #blog,
+body:has(#media-btn:hover) #media,
+body:has(#col-btn:hover) #col {
+  display: inline;
+}
+
+.inside{
+    display: grid;
+    position:absolute;
+  top:10vh;
+  height:40vh;
+    grid-area: 1 / 1;
+  display: grid;
+  place-items: center;
+}
+.normal {
+  display:none;
+ height: 40vh;
+ filter: brightness(0) saturate(100%) invert(43%) sepia(89%) saturate(965%) hue-rotate(360deg) brightness(101%) contrast(105%);
+}
+
+</style>

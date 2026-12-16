@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+            <link href="/,style/item.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+    
+            <div class="flex nav shadow">
+      <button class="navbutton button" onclick="navigate('itembox/itembox')">Back</button>
+    </div>
+<div class="wrapper">
+  <div class="wrapper2">
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/drhouse1.jpg" class="front dvd">
+    <img src="/images/shows/drhouse2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/evangelion1.jpg" class="front dvd">
+    <img src="/images/shows/evangelion2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/hanakokun1.jpg" class="front dvd">
+    <img src="/images/shows/hanakokun2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/itcrowd1.jpg" class="front dvd">
+    <img src="/images/shows/itcrowd2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/mitm1.jpg" class="front dvd">
+    <img src="/images/shows/mitm2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/gorrilaz1.png" class="front dvd">
+    <img src="/images/shows/gorrilaz2.png" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/mynameisearl1.jpg" class="front dvd">
+    <img src="/images/shows/mynameisearl2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/scrubs1.jpg" class="front dvd">
+    <img src="/images/shows/scrubs2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/tadc1.jpg" class="front dvd">
+    <img src="/images/shows/tadc2.webp" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+<div class="card">
+  <div class="inner">
+    <img src="/images/shows/ted1.jpg" class="front dvd">
+    <img src="/images/shows/ted2.jpg" class="spine dvd">
+    <div class="bottom dvd"></div>
+  </div>
+</div>
+
+</div>
+</div>
+<style>
+
+</style>
+<script>
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card => {
+  card.addEventListener('click', () => {
+  const isActive = card.classList.contains('active');
+    if (isActive) {
+      card.classList.remove('active');
+      setTimeout(() => {
+      cardstyle.zIndex = 0;
+      }, 800);
+     } else {
+      cardstyle.zIndex = 10;
+      card.classList.add('active');
+    }
+  });
+});
+</script>
+  </body>
+</html>

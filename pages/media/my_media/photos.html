@@ -1,0 +1,42 @@
+
+    <div class="flex nav shadow">
+      <button class="navbutton" onclick="navigate('media/my_media/mymediahome')">Back</button>
+
+    </div>
+    
+    <disp class="flex column" id="disp"> 
+    <h1>2026</h1>
+    <row id="2026" class="grid">
+
+    </row>
+    </disp>
+
+  <script>
+function loadBatch() {
+  load(1, 73, "/images/pictures/", "2026", ".jpg");
+}
+
+function load(start, end, dir, year, type) {
+  const yr = document.getElementById(year);
+
+  for (let i = end; i >= start; i--) {
+    const li = document.createElement('div');
+    const img = document.createElement('img');
+    li.className = "object";
+    img.src = `${dir}${i}${type}`;
+    yr.appendChild(li);
+    li.appendChild(img);
+    li.addEventListener("click", () => {
+      li.classList.toggle("zoom");
+    });
+    img.onerror = function() {
+      li.remove();
+    };
+  }
+}
+
+loadBatch();
+  </script>
+  <style>
+    img{width:100%;}
+  </style>

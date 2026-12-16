@@ -1,0 +1,32 @@
+<music class="flex shadow center column" id="musicplayer">
+      
+      <div class="column outset flex" id="topmusic">
+        <img id="topb" src="/images/topbar.png">
+        <topbar class="toptop outset">
+          
+          <img id="songimg" class="inset" src="/images/icon.png">
+          <sidebar class="column  maxw">
+            <div id="titlewrap"><p id="songtitle">title - artist</p></div>
+            <input class="eqslider pointer inset" type="range" id="eq1" min="0" max="100" value="100">
+          </sidebar>
+        </topbar>
+        
+        <botmbar class="botm">
+          <input class="eqslider pointer inset" type="range" id="eq2" min="0" max="100" value="0">
+        
+<inp class="musicinput">
+  <div class="controlls pointer" onclick="back()"    id="reverse"></div>
+  <div class="controlls pointer" onclick="play()"    id="play"></div>
+  <div class="controlls pointer" onclick="pause()"   id="pause"></div>
+  <div class="controlls pointer" onclick="stop()"    id="stop"></div>
+  <div class="controlls pointer" onclick="skip()"    id="forward"></div>
+</inp>
+          
+          <audio autoplay onended="skip()" id="audio">
+            <source src="" type="audio/mpeg">
+          </audio>
+          
+        </botmbar>
+        </div>
+    </music>
+<script src="/js/musicjs"></script>

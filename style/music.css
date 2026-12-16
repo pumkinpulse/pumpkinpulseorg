@@ -1,0 +1,180 @@
+    @font-face {
+    font-family: winamp;
+    src: url(/fonts/winamp.otf);
+}
+
+body{  image-rendering: pixelated;
+  font-family:comic;
+  display:flex;
+  height: 98vh; }
+.controlls {
+  width: 16px;
+  height: 12px;
+  background-image: url('/images/winamp.png'); /* match your exact file path */
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  display: inline-block;
+  transition:none;
+}
+
+/* Normal raised states (top 3 rows) */
+#pause   { background-position: 0px 0px; }
+#reverse { background-position: -16px 0px; }
+#play    { background-position: 0px -12px; }
+#forward { background-position: -16px -12px; }
+#stop    { background-position: 0px -24px; }
+
+/* Pressed sunken states when clicked (bottom 3 rows) */
+#pause:active   { background-position: 0px -36px; }
+#reverse:active { background-position: -16px -36px; }
+#play:active    { background-position: 0px -48px; }
+#forward:active { background-position: -16px -48px; }
+#stop:active    { background-position: 0px -60px; }
+
+#songimg{
+  width:80px;
+  height:80px;
+}
+#musicplayer{ font-family:winamp; color:green; font-size:8px;  background-image: linear-gradient(to right, rgba(31, 31, 49), rgba(57, 57, 90), rgba(31, 31, 49));}
+#topmusic{display:flex; flex-direction:column; padding:4px; }
+.toptop{display:flex; flex-direction:row;}
+
+#topb{width:340px; height:16px; }
+.musicinput{
+display: flex;
+  justify-content:center;
+}
+
+#titlewrap {
+  color: rgba(0, 248, 0);
+  width: 250px;  
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  
+  /* Your inset borders */
+  border-right: 2px solid rgb(106, 106, 122);
+  border-bottom: 2px solid rgb(106, 106, 122);
+  border-left: 2px solid rgb(31, 31, 49);
+  border-top: 2px solid rgb(31, 31, 49);
+}
+
+#songtitle {
+  margin: 0px;
+  display: inline-block;
+  text-align: left;
+  white-space: nowrap;
+  min-width: 100%; 
+  -moz-transform: translateX(100%);
+  -webkit-transform: translateX(100%);
+  transform: translateX(100%);
+  
+  -moz-animation: my-animation 15s linear infinite;
+  -webkit-animation: my-animation 15s linear infinite;
+  animation: my-animation 15s linear infinite;
+}
+
+/* for Firefox */
+@-moz-keyframes my-animation {
+  from { -moz-transform: translateX(100%); }
+  to { -moz-transform: translateX(-100%); }
+}
+
+/* for Chrome */
+@-webkit-keyframes my-animation {
+  from { -webkit-transform: translateX(100%); }
+  to { -webkit-transform: translateX(-100%); }
+}
+
+@keyframes my-animation {
+  from {
+    -moz-transform: translateX(100%);
+    -webkit-transform: translateX(100%);
+    transform: translateX(100%);
+  }
+  to {
+    -moz-transform: translateX(-100%);
+    -webkit-transform: translateX(-100%);
+    transform: translateX(-100%);
+  }}
+
+#musicplayer { width:350px; height:150px; padding:4px; }
+#sidebar { flex-grow:1;}
+#main {flex-grow:5;  display:flex; }
+#pointer {height:30px; width:30px;}
+#contents{display:flex; flex-direction:column;}
+/* Reset default browser slider styles first */
+#eq1, #eq2 {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+#eq1 {
+  width: 60%;
+  height: 10px;
+  margin-top: 4px;
+  margin-left: 3px;
+  background-color: rgb(24, 146, 11);
+  border-radius: 5px;
+}
+
+/* EQ1 Thumb - Chrome / Edge / Safari */
+#eq1::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 10px;
+  background-image: url('/images/buttons/scroll.png');
+  background-size: cover;
+  cursor: pointer;
+  border-radius: 0;
+  border: none;
+}
+
+/* EQ1 Thumb - Firefox */
+#eq1::-moz-range-thumb {
+  width: 15px;
+  height: 10px;
+  background-image: url('/images/buttons/scroll.png');
+  background-size: cover;
+  cursor: pointer;
+  border-radius: 0;
+  border: none;
+}
+
+#eq2 {
+  width: 90%;
+  height: 9px;
+  background: transparent;
+  overflow: visible;
+}
+
+/* EQ2 Thumb - Chrome / Edge / Safari */
+#eq2::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  z-index: 20;
+  width: 28px;
+  height: 10px;
+  background-image: url('/images/buttons/time.png');
+  background-size: cover;
+  cursor: pointer;
+  border-radius: 0;
+  border: none;
+}
+
+/* EQ2 Thumb - Firefox */
+#eq2::-moz-range-thumb {
+  z-index: 20;
+  width: 28px;
+  height: 10px;
+  background-image: url('/images/buttons/time.png');
+  background-size: cover;
+  cursor: pointer;
+  border-radius: 0;
+  border: none;
+}
+
+
+
+
